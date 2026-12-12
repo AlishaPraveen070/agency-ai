@@ -1,16 +1,80 @@
-# React + Vite
+# Agency AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern digital marketing agency landing page built with React, Vite, and Tailwind CSS v4. Features a fully responsive layout with dark mode support.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [React 19](https://react.dev/)
+- [Vite 8](https://vite.dev/)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- [Manrope](https://fonts.google.com/specimen/Manrope) — Google Font
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Dark / Light theme toggle
+- Responsive navbar with mobile menu
+- Services section (Ads, Content, Marketing, Social)
+- Portfolio / Our Work showcase
+- Team members section
+- Trusted by logos (Microsoft, Google, Airbnb, Zoom, Coinbase, Rakuten)
+- Contact form section
+- Social media links (Facebook, Twitter, Instagram, LinkedIn)
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Prerequisites
+
+- Node.js >= 18
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development
+
+```bash
+npm run dev
+```
+
+### Build
+
+```bash
+npm run build
+```
+
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+### Lint
+
+```bash
+npm run lint
+```
+
+## Project Structure
+
+```
+src/
+├── assets/         # Images, icons, SVGs and asset exports
+├── components/
+│   └── Navbar.jsx  # Sticky responsive navbar with theme toggle
+├── App.jsx         # Root component with theme state
+└── index.css       # Global styles, Tailwind config, custom theme
+```
+
+## Theme
+
+The app uses a class-based dark mode strategy via Tailwind CSS v4's `@custom-variant`. The `dark` class is toggled on the root `div` in `App.jsx` based on the theme state.
+
+Custom brand color defined in `index.css`:
+
+```css
+@theme {
+  --color-primary: #5044E5;
+}
+```
